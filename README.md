@@ -114,4 +114,5 @@ curl -X POST http://127.0.0.1:8000/generate \
 
 - [x] 阶段一 本机验证（uvicorn + /docs + curl）
 - [x] 阶段二 Docker 容器化（compose + 健康检查 + 权重挂载）
-- [ ] 阶段三 云服务器上线（Nginx 反代 + HTTPS）
+- [x] 阶段三 公网访问：cpolar 内网穿透（临时隧道）+ X-API-Key 鉴权验证通过
+- [ ] 云服务器上线（Nginx 反代 + HTTPS，成本原因暂缓）

@@ -12,7 +12,7 @@ from .model import load_generator                                   #从自己�
 from .schemas import GenerateRequest, GenerateResponse              #定义请求与响应数据格式②
 
 MODEL_PATH = os.environ.get("MODEL_PATH","/models")     #从环境变量读取模型路径
-API_KEY = os.environ.get("API_kEY","")                  #密码
+API_KEY = os.environ.get("API_KEY","")                  #密码
 MAX_NEW_TOKENS_LIMIT = int(os.environ.get("MAX_NEW_TOKENS_LIMIT","256"))  #生成上线
 
 logging.basicConfig(                                                #设置日志的级别为INFO，并规定日志输出格式
